@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花星空mv_麻花mv91涩视_星空MV在线播放与高清资源</title>
+<meta name="description" content="麻花星空mv官方站点，汇集麻花mv91涩视热门MV、高清星空影片与影迷短片，提供清晰分类、快速检索与流畅在线播放体验。">
+<meta name="keywords" content="麻花星空mv,麻花mv91涩视,星空MV,高清MV,在线播放">
+<meta name="theme-color" content="#0b1a33">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-2:#7b3dff;
+  --accent:#ffb020;
+  --ink:#0b1a33;
+  --ink-2:#3a4a66;
+  --line:#dfe6f5;
+  --bg:#f4f7ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,26,51,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.4rem);
+  font-weight:800;
+  letter-spacing:.4px;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{color:var(--accent);-webkit-text-fill-color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e9f0ff;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:.3s;
+}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:28px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1200px 500px at 12% 0%,rgba(123,61,255,.55),transparent 60%),
+    radial-gradient(900px 460px at 88% 18%,rgba(43,92,255,.55),transparent 62%),
+    linear-gradient(160deg,#081428,#0d2b55 55%,#123a6e);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(2px 2px at 20% 30%,rgba(255,255,255,.8),transparent),
+    radial-gradient(1.6px 1.6px at 70% 18%,rgba(255,255,255,.7),transparent),
+    radial-gradient(1.6px 1.6px at 46% 62%,rgba(255,255,255,.6),transparent),
+    radial-gradient(2px 2px at 84% 72%,rgba(255,255,255,.7),transparent);
+  background-repeat:repeat;background-size:520px 520px;opacity:.65;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,2vw,1.12rem);color:#d7e3ff;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(43,92,255,.42)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(43,92,255,.55)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-3px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;color:#bcd0ff}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+
+/* Sections */
+.section{padding:clamp(2.6rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,1.95rem);font-weight:800}
+.section-head h2::after{
+  content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.section-head p{color:var(--ink-2);margin-top:1rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);
+  background:#e8eeff;padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* Toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 260px;position:relative}
+.search-box input{
+  width:100%;padding:.8rem 1rem .8rem 2.6rem;border:1px solid var(--line);border-radius:12px;
+  background:#fff;font-size:1rem;transition:border-color .25s,box-shadow .25s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(43,92,255,.14);outline:none}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.95rem;opacity:.7;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.9rem;font-weight:600;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(43,92,255,.3)}
+
+/* Card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card.hidden{display:none}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce6ff}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.07)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(8,20,40,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;font-weight:700;margin-bottom:.45rem}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin-bottom:1rem}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.meta{font-size:.8rem;color:#7c8aa5}
+.act{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .7rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.82rem;font-weight:700;color:var(--ink-2);background:#fff;transition:.25s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffeef0;border-color:#ffb3bd;color:#e0244a}
+.act.saved{background:#fff5e2;border-color:var(--accent);color:#a86b00}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem}
+.tag{font-size:.74rem;background:#eef3ff;color:var(--brand);padding:.18rem .55rem;border-radius:6px;font-weight:600}
+
+/* Feature strip */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  transition:transform .3s,box-shadow .3s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(140deg,#e8eeff,#f2edff);color:var(--brand);margin-bottom:.9rem;
+}
+.feature h3{font-size:1.02rem}
+.feature p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* Article / split */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.panel h3{font-size:1.1rem}
+.panel p{color:var(--ink-2);font-size:.95rem}
+.quote{
+  border-left:4px solid var(--brand);padding:.6rem 1rem;background:#f2f6ff;border-radius:0 10px 10px 0;
+  color:var(--ink-2);font-size:.94rem;margin:1rem 0;
+}
+.news-list li{
+  padding:.9rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.9rem;align-items:flex-start;
+}
+.news-list li:last-child{border-bottom:0}
+.news-list time{font-size:.8rem;color:var(--brand);font-weight:700;white-space:nowrap}
+.news-list strong{display:block;font-size:.95rem}
+.news-list span{font-size:.86rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .25s;
+}
+.faq-q:hover{background:#f2f6ff}
+.faq-q .sign{font-size:1.3rem;color:var(--brand);transition:transform .3s;line-height:1}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0b1a33,#17356b 60%,#2b5cff);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.8rem);margin-bottom:.4rem}
+.cta-band p{color:#cddcff;margin:0;max-width:44em}
+
+/* Footer */
+.site-footer{background:#0a1730;color:#b9c7e4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#b9c7e4;font-size:.9rem;line-height:2}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;font-size:.82rem;color:#8ea2c6;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0b1a33;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:.35s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(43,92,255,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 14px 30px rgba(11,26,51,.12);
+  }
+  .nav.open{max-height:420px;padding-bottom:1rem}
+  .nav a{padding:.8rem .6rem;border-bottom:1px solid var(--line)}
+  .hero-stats{gap:1.1rem}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">麻花星空<span>MV</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#library">精选片库</a>
+      <a href="#features">观看体验</a>
+      <a href="#story">品牌故事</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">麻花星空 MV 官方内容中心</span>
+        <h1>麻花星空mv，让每一帧画面都<em>值得收藏</em></h1>
+        <p class="lead">麻花星空mv 与麻花mv91涩视联合整理的高清影像片库，覆盖星空实拍、城市夜景、音乐现场与影迷短片，片源按主题精细分类，随时检索、随手收藏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库浏览</a>
+          <a class="btn btn-ghost" href="#story">了解我们</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,860+</strong>近两年上线片源</div>
+          <div><strong>4K HDR</strong>主流清晰度标</div>
+          <div><strong>27</strong>内容主题分类</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="麻花星空mv片库主视觉：满天星河与山谷夜景" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">片库检索</span>
+        <h2>麻花星空mv 精选片库</h2>
+        <p>输入关键词即可实时筛选，也可以按主题标签快速定位。所有片目均由内容编辑二次复核，标注清晰度、时长与更新日期，方便你按兴趣找到想看的麻花星空mv。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索片名或标签</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、主题或标签，例如：星空、夜景、现场" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="星空">星空</button>
+          <button class="chip" data-filter="夜景">夜景</button>
+          <button class="chip" data-filter="音乐">音乐</button>
+          <button class="chip" data-filter="城市">城市</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="星空" data-tags="星空 银河 延时">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=700&q=70" alt="麻花星空mv《银河走廊》片段：高原星轨延时画面" loading="lazy" width="700" height="440">
+            <span class="badge">4K · 星空</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">星空</span><span class="tag">延时</span></div>
+            <h3>银河走廊 · 高原星轨延时</h3>
+            <p>连续九小时拍摄的高原夜空素材，麻花星空mv 剪辑版本保留完整星轨走向，适合作为屏保与背景素材使用。</p>
+            <div class="card-foot">
+              <span class="meta">12 分钟 · 2026-11-18</span>
+              <button class="act like" aria-pressed="false">♡ <span>128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="夜景" data-tags="夜景 天台 霓虹">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="麻花mv91涩视《天台信号》片段：城市夜景与霓虹灯光" loading="lazy" width="700" height="440">
+            <span class="badge">HDR · 夜景</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">夜景</span><span class="tag">城市</span></div>
+            <h3>天台信号 · 霓虹与雨夜</h3>
+            <p>以雨后天台为舞台的短片，冷暖光交错，麻花mv91涩视 版本补充了环境声轨，画面层次更贴近现场感受。</p>
+            <div class="card-foot">
+              <span class="meta">8 分钟 · 2026-11-06</span>
+              <button class="act like" aria-pressed="false">♡ <span>94</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐" data-tags="音乐 现场 舞台">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" alt="麻花星空mv《现场回声》片段：演唱会舞台灯光与观众" loading="lazy" width="700" height="440">
+            <span class="badge">现场 · 音乐</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">音乐</span><span class="tag">现场</span></div>
+            <h3>现场回声 · 舞台直拍合辑</h3>
+            <p>收录六场小型现场的多机位直拍，麻花星空mv 以稳定器段落为主，保留歌手与乐手的呼吸细节。</p>
+            <div class="card-foot">
+              <span class="meta">21 分钟 · 2026-10-29</span>
+              <button class="act like" aria-pressed="false">♡ <span>206</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-tags="城市 街道 人文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=70" alt="麻花星空mv《城市漫游》片段：街区延时与行人" loading="lazy" width="700" height="440">
+            <span class="badge">1080P · 城市</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">城市</span><span class="tag">人文</span></div>
+            <h3>城市漫游 · 街区延时</h3>
+            <p>从清晨到深夜的街区切片，麻花星空mv 用一组延时段落记录生活节奏，适合搭配讲解或空镜使用。</p>
+            <div class="card-foot">
+              <span class="meta">15 分钟 · 2026-10-12</span>
+              <button class="act like" aria-pressed="false">♡ <span>77</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="星空" data-tags="星空 露营 湖畔">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=70" alt="麻花mv91涩视《湖畔星野》片段：湖面倒映星空" loading="lazy" width="700" height="440">
+            <span class="badge">4K · 星空</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">星空</span><span class="tag">露营</span></div>
+            <h3>湖畔星野 · 静谧长镜头</h3>
+            <p>固定机位记录湖面倒映银河的变化，麻花mv91涩视 版本减少噪点处理，星点保留更自然。</p>
+            <div class="card-foot">
+              <span class="meta">10 分钟 · 2026-09-27</span>
+              <button class="act like" aria-pressed="false">♡ <span>152</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="夜景" data-tags="夜景 航拍 桥梁">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=70" alt="麻花星空mv《光带》片段：航拍夜间山脉与光带" loading="lazy" width="700" height="440">
+            <span class="badge">2K · 夜景</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">夜景</span><span class="tag">航拍</span></div>
+            <h3>光带 · 夜间航拍集</h3>
+            <p>沿河与山脊线飞行的夜间航拍素材，麻花星空mv 提供慢速与快速两个版本，便于后期二次剪辑。</p>
+            <div class="card-foot">
+              <span class="meta">9 分钟 · 2026-09-08</span>
+              <button class="act like" aria-pressed="false">♡ <span>118</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐" data-tags="音乐 幕后 录音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="麻花mv91涩视《录音室日记》片段：录音棚设备与乐手" loading="lazy" width="700" height="440">
+            <span class="badge">幕后 · 音乐</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">音乐</span><span class="tag">幕后</span></div>
+            <h3>录音室日记 · 幕后记录</h3>
+            <p>记录一首歌从试唱到成型的完整过程，麻花mv91涩视 保留现场争论与重录片段，情绪真实。</p>
+            <div class="card-foot">
+              <span class="meta">18 分钟 · 2026-08-21</span>
+              <button class="act like" aria-pressed="false">♡ <span>163</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-tags="城市 地铁 通勤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="麻花星空mv《早班车》片段：城市通勤画面" loading="lazy" width="700" height="440">
+            <span class="badge">1080P · 城市</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">城市</span><span class="tag">通勤</span></div>
+            <h3>早班车 · 通勤群像</h3>
+            <p>跟随早班车的视线记录城市人群，麻花星空mv 在剪辑上保持克制，只留最真实的日常片段。</p>
+            <div class="card-foot">
+              <span class="meta">13 分钟 · 2026-08-04</span>
+              <button class="act like" aria-pressed="false">♡ <span>64</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看体验</span>
+        <h2>为什么选择麻花星空mv</h2>
+        <p>我们把「找得到、看得清、留得住」作为内容运营的三条底线，从检索到播放再到收藏，每一步都尽量少一步操作。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">🎯</div>
+          <h3>精准检索</h3>
+          <p>片名、主题、清晰度与更新日期均可作为筛选条件，输入关键词即时反馈结果，麻花星空mv 库内内容一秒可达。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🎧</div>
+          <h3>清晰音画</h3>
+          <p>主流片源提供 4K 与 HDR 规格，音轨经统一响度处理，麻花mv91涩视 合作片目额外保留现场环境声。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">📌</div>
+          <h3>即时收藏</h3>
+          <p>点击收藏即可标记喜欢的片目，状态实时反馈；点赞数据同步更新，帮助你快速判断热门与冷门内容。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🛠️</div>
+          <h3>创作友好</h3>
+          <p>空镜、延时与现场片段按用途标注，便于二次创作与素材检索，麻花星空mv 坚持对每段素材写明参数与建议用法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>麻花星空mv 的内容方法论</h2>
+        <p>一个好片库，靠的不是数量堆积，而是编辑在取舍之间留下的判断。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>从素材筛选到成片上线</h3>
+          <p>麻花星空mv 的内容团队由拍摄、剪辑与策展三个角色组成。每一条片目上线前，会经过一次「画质核验」与一次「信息复核」：前者确认分辨率、码率与音轨是否达标，后者核对标题、标签、时长和上线日期是否准确。麻花mv91涩视 作为合作片库，提供大量现场类与幕后类素材，为整个内容池补上了「真实感」这一环。</p>
+          <p>我们更愿意把麻花星空mv 做成一个可持续更新的影像档案，而不是一次性堆满的列表页。因此片目会按主题长期归档，过时或重复的素材会被降权，页面始终保留最新、最清晰、信息最完整的一批内容。</p>
+          <div class="quote">「星空之所以耐看，不是因为一次爆发的亮度，而是因为它稳定地亮着。」这也是麻花星空mv 对内容更新的理解。</div>
+          <h3>与创作者共同成长</h3>
+          <p>平台长期开放投稿通道，独立摄影师、剪辑师与音乐场地方都可以提交片源。审核通过后，麻花星空mv 会为每条内容补充结构化标签与检索词，让好内容更容易被找到。对于麻花mv91涩视 的现场素材，我们会额外标注机位、场次与收音方式，方便同业参考。</p>
+        </div>
+        <aside class="panel">
+          <h3>内容结构一览</h3>
+          <p>当前片库共设 27 个主题分类，其中四个一级分类贡献了主要观看量：</p>
+          <ul class="news-list">
+            <li><time>34%</time><div><strong>星空与自然</strong><span>星轨延时、湖畔长镜、高原夜空</span></div></li>
+            <li><time>26%</time><div><strong>夜景与城市</strong><span>天台雨夜、霓虹街景、航拍光带</span></div></li>
+            <li><time>22%</time><div><strong>音乐与现场</strong><span>舞台直拍、录音室记录、幕后花絮</span></div></li>
+            <li><time>18%</time><div><strong>人文与日常</strong><span>通勤群像、街区切片、纪录片式空镜</span></div></li>
+          </ul>
+          <p style="margin-top:1rem">分类会按季度调整，麻花星空mv 每季更新一次归档策略，确保检索入口与实际内容一致。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>麻花星空mv 近期更新动态</h2>
+        <p>以下是片库近期的上线与调整记录，帮助老用户了解哪些内容值得回看。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <ul class="news-list">
+            <li><time>2026-11-18</time><div><strong>《银河走廊》4K 版本上线</strong><span>麻花星空mv 新增高原星轨延时完整版，噪点控制与星点保留均做了重新处理。</span></div></li>
+            <li><time>2026-11-06</time><div><strong>麻花mv91涩视 现场片目合并归档</strong><span>六场小型现场直拍统一归入「现场回声」合辑，机位与场次信息已补充完整。</span></div></li>
+            <li><time>2026-10-29</time><div><strong>检索面板支持清晰度筛选</strong><span>片库工具栏增加关键词实时过滤，输入标签即可联动主题分类。</span></div></li>
+            <li><time>2026-10-12</time><div><strong>城市漫游系列完成第二季更新</strong><span>新增四段街区延时，麻花星空mv 同步补充了拍摄时段与环境信息。</span></div></li>
+            <li><time>2026-09-27</time><div><strong>湖畔星野长镜头修复完成</strong><span>麻花mv91涩视 提供原始素材，重新渲染后水面色阶更加平顺。</span></div></li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>编辑点评</h3>
+          <p>本季度最值得反复观看的，是星空与夜景两条线的交叉内容。麻花星空mv 在这类片目上坚持「少剪辑、多留白」的原则，把时间交给画面本身，观感上更接近在现场等待的过程。</p>
+          <p>麻花mv91涩视 带来的现场素材则提供了另一种节奏：机位跟随、光线突变、声音层次丰富。两类内容放在同一片库里，恰好让页面有了冷暖对比，也让检索结果更有辨识度。</p>
+          <p>如果你只想看画面，可以从「星空」标签进入；如果你更在意气氛与声音，建议优先浏览「音乐」与「夜景」两个分类。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于麻花星空mv 的常见疑问</h2>
+        <p>点击问题展开查看说明，未覆盖到的内容欢迎通过页脚渠道反馈。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花星空mv 的片源多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>片库按周更新，主要上线集中在每周三与周六。麻花星空mv 会在资讯区同步记录更新内容，方便你判断是否有必要回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花mv91涩视 与本站是什么关系？<span class="sign">+</span></button>
+          <div class="faq-a"><p>麻花mv91涩视 是面向现场与幕后内容的合作片库。麻花星空mv 与其共享素材审核标准，并在片目信息中标注来源，便于用户区分素材类型。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会保存吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>页面上的收藏与点赞为前端即时状态，点击后颜色与数字会立刻变化，用于标记你的偏好；具体片目信息仍以片库列表为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的影像作品？<span class="sign">+</span></button>
+          <div class="faq-a"><p>独立创作者可通过页脚的联系渠道提交片源简介与样片链接。麻花星空mv 会在一周内完成画质核验，通过后补充结构化标签并安排上线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索不到想看的内容怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议缩短关键词，只保留主题词，例如「星轨」「雨夜」「录音室」。麻花星空mv 的检索同时匹配片名与标签，词越短命中率越高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入麻花星空mv 影像计划</h2>
+          <p>无论你是摄影师、剪辑师还是音乐现场的组织者，都可以把作品交给麻花星空mv 整理发布，与麻花mv91涩视 的现场素材一起，构成更完整的影像档案。</p>
+        </div>
+        <a class="btn btn-ghost" href="#top">回到顶部</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>麻花星空mv</h3>
+        <p style="font-size:.9rem;color:#8ea2c6;margin:0">麻花星空mv 官方内容中心，持续整理星空、夜景、音乐与城市主题的高清影像，提供检索、收藏与清晰的片目信息。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <p><a href="#library">精选片库</a><br><a href="#features">观看体验</a><br><a href="#story">品牌故事</a><br><a href="#news">动态资讯</a></p>
+      </div>
+      <div>
+        <h3>帮助与联系</h3>
+        <p><a href="#faq">常见问题</a><br><a href="#top">回到顶部</a><br><a href="mailto:contact@mahuatang.cn">投稿与反馈</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻花星空mv · 麻花mv91涩视 合作内容中心</span>
+      <span>页面内容与标签经人工核验 · 手机端自适应</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags')||'')).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      if(okCat && okKw){
+        card.classList.remove('hidden');
+        visible++;
+      }else{
+        card.classList.add('hidden');
+      }
+    });
+    if(visible === 0){ showToast('未找到匹配片目，试试更短的关键词'); }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var debounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞该片目' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻花星空mv",
+  "alternateName": "麻花mv91涩视",
+  "url": "https://example.com/mahua-xingkong-mv",
+  "description": "麻花星空mv官方内容中心，提供星空实拍、城市夜景、音乐现场与影迷短片的高清片库与检索服务。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/mahua-xingkong-mv?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻花星空mv",
+  "url": "https://example.com/mahua-xingkong-mv",
+  "logo": "https://example.com/mahua-xingkong-mv/logo.png",
+  "description": "专注星空、夜景与音乐现场影像整理的品牌内容站，与麻花mv91涩视合作提供现场素材。"
+}
+</script>
+</body>
+</html>
