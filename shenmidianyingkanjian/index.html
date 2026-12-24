@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神迷电影_悬疑烧脑片单_迷影观影指南</title>
+<meta name="description" content="神迷电影专注悬疑烧脑影片推荐，聚合迷影片单、深度解析、观影路线与影迷评论，带你走进让人反复回味的神迷电影世界。">
+<meta name="keywords" content="神迷电影,悬疑烧脑片单,迷影观影指南,烧脑电影推荐">
+<meta name="author" content="神迷电影">
+<meta name="theme-color" content="#141a2e">
+<meta property="og:title" content="神迷电影_悬疑烧脑片单_迷影观影指南">
+<meta property="og:description" content="神迷电影专注悬疑烧脑影片推荐，聚合迷影片单、深度解析、观影路线与影迷评论。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "神迷电影",
+  "alternateName": "神迷电影·迷影观影指南",
+  "url": "https://www.shenmi-movie.example/",
+  "inLanguage": "zh-CN",
+  "description": "神迷电影是面向悬疑烧脑爱好者的观影指南品牌，提供片单推荐、剧情解析、观影路线与影迷交流。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "神迷电影",
+    "slogan": "看见故事的背面"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141a2e;
+  --ink-2:#1d2542;
+  --ink-3:#2a3358;
+  --paper:#f4f6fb;
+  --paper-2:#e8ecf6;
+  --text:#1b2136;
+  --muted:#5c6684;
+  --accent:#e0473c;
+  --accent-2:#f2a03d;
+  --teal:#2f8f9d;
+  --line:#d6dcec;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,26,46,.10);
+  --shadow-lg:0 22px 50px rgba(20,26,46,.18);
+  --max:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--text);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px;}
+.container{width:92%;max-width:var(--max);margin:0 auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(20,26,46,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:800;font-size:1.18rem;letter-spacing:.06em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 18px rgba(224,71,60,.35);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;
+}
+.nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  color:#cfd7ef;font-size:.95rem;transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;}
+.nav a.active{background:var(--accent);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 520px at 82% 8%, rgba(47,143,157,.42), transparent 62%),
+    radial-gradient(700px 420px at 8% 92%, rgba(224,71,60,.36), transparent 60%),
+    linear-gradient(160deg,#101627 0%,#1a2240 55%,#141a2e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:64px 64px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#ffd8a8;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--accent-2);}
+h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.22;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:#ffb86b;}
+.hero p.lead{color:#c7d0ea;font-size:clamp(.98rem,1.6vw,1.08rem);margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(224,71,60,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(224,71,60,.45);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.14);}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#9fb0d6;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+  border:1px solid rgba(255,255,255,.18);
+}
+.floating-tag{
+  position:absolute;background:#fff;color:var(--ink);
+  padding:.6rem .9rem;border-radius:12px;font-size:.8rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.floating-tag.t1{top:8%;left:-6%;}
+.floating-tag.t2{bottom:12%;right:-5%;background:var(--accent-2);color:#20150a;}
+.floating-tag.t3{bottom:38%;left:-8%;background:var(--teal);color:#fff;}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:64ch;margin-bottom:2rem;}
+.section-kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;font-weight:800;line-height:1.3;}
+h3{font-size:1.15rem;margin:0 0 .5rem;font-weight:800;}
+.section-head p{color:var(--muted);margin:0;}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.search-row input{
+  flex:1 1 240px;padding:.65rem 1rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--text);
+}
+.search-row input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(224,71,60,.14);}
+.search-row .btn{padding:.65rem 1.1rem;font-size:.9rem;background:var(--ink);color:#fff;}
+.result-hint{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem;}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(20,26,46,.05);
+  display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c6d0e8;}
+.card-media{position:relative;overflow:hidden;background:var(--paper-2);}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,26,46,.86);color:#fff;
+  font-size:.72rem;padding:.24rem .6rem;border-radius:999px;font-weight:700;letter-spacing:.04em;
+}
+.badge.hot{background:var(--accent);}
+.heart{
+  position:absolute;top:.6rem;right:.6rem;display:flex;align-items:center;gap:.3rem;
+  background:rgba(255,255,255,.92);border:none;border-radius:999px;
+  padding:.28rem .6rem;font-size:.78rem;font-weight:700;color:var(--muted);
+  transition:background .2s,color .2s,transform .2s;
+}
+.heart:hover{transform:scale(1.06);}
+.heart[aria-pressed="true"]{background:#ffe3e0;color:var(--accent);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap;}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;}
+.tag{font-size:.72rem;background:var(--paper-2);color:#4a5678;padding:.2rem .55rem;border-radius:6px;font-weight:600;}
+
+/* Feature / route */
+.route{
+  background:linear-gradient(150deg,#1a2240,#141a2e 70%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.route::before{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,143,157,.35),transparent 70%);
+  top:-140px;right:-120px;
+}
+.route h2{color:#fff;}
+.route .section-head p{color:#b7c3e2;}
+.route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;position:relative;z-index:2;}
+.step{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:16px;padding:1.2rem;transition:background .25s,transform .25s;
+}
+.step:hover{background:rgba(255,255,255,.13);transform:translateY(-4px);}
+.step .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--accent-2);color:#20150a;font-weight:800;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;color:#fff;}
+.step p{margin:0;font-size:.88rem;color:#b7c3e2;}
+
+/* About + image */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.about-text p{color:var(--muted);}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;}
+.checklist li::before{
+  content:"＋";color:var(--accent);font-weight:800;flex:0 0 auto;
+}
+
+/* Quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.quote{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.3rem;box-shadow:0 4px 14px rgba(20,26,46,.05);
+  transition:transform .25s,box-shadow .25s;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.quote p{margin:0 0 .8rem;font-size:.92rem;color:#39415e;}
+.quote .who{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#6fb9c4);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--text);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span.chev{transition:transform .25s;color:var(--accent);font-weight:800;}
+.faq-item.open .faq-q span.chev{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{padding-bottom:1.05rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--accent),#b8332a);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0;}
+.cta p{color:#ffdcd8;margin:0 0 1rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:10px;border:none;font-size:.95rem;
+}
+.cta-form button{
+  padding:.75rem 1.3rem;border-radius:10px;border:none;background:var(--ink);color:#fff;
+  font-weight:700;font-size:.95rem;transition:transform .2s,background .25s;
+}
+.cta-form button:hover{transform:translateY(-2px);background:#0d1220;}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#a8b4d4;padding:3rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+.site-footer ul a:hover{color:#fff;}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.8rem;color:#7c89ad;}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);z-index:120;
+  transition:transform .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--ink);color:#fff;font-size:1.1rem;z-index:100;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-4px);background:var(--accent);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{max-width:420px;}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(20,26,46,.98);border-bottom:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;padding:.6rem 4%;gap:0;}
+  .nav a{padding:.75rem .6rem;border-radius:8px;}
+  .floating-tag{display:none;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-media img{aspect-ratio:16/9;}
+}
+@media (max-width:480px){
+  .logo{font-size:1.02rem;}
+  .btn{padding:.62rem 1.1rem;font-size:.9rem;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn{justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="神迷电影 首页">
+      <span class="logo-mark" aria-hidden="true">迷</span>
+      <span>神迷电影</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#films">迷影片单</a></li>
+        <li><a href="#route">观影路线</a></li>
+        <li><a href="#about">关于神迷</a></li>
+        <li><a href="#voices">影迷之声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Mystery Film Guide</span>
+        <h1>神迷电影，<em>看见故事的背面</em></h1>
+        <p class="lead">我们只做一件事：把值得反复推敲的悬疑烧脑影片挑出来，配上可操作的观影路线与不剧透的解析，让每一次观影都成为一次推理练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览迷影片单 →</a>
+          <a class="btn btn-ghost" href="#route">查看观影路线</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>部精选神迷电影</span></div>
+          <div><strong>46</strong><span>套烧脑片单</span></div>
+          <div><strong>12 万</strong><span>影迷收藏与讨论</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="暗调影院座椅与银幕光影，象征神迷电影的悬疑观影氛围" width="900" height="1125" loading="eager">
+        <span class="floating-tag t1">零剧透解析</span>
+        <span class="floating-tag t2">每周更新</span>
+        <span class="floating-tag t3">迷影评分 8.7</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">精选片单</span>
+        <h2>本周神迷电影片单：先看哪一部？</h2>
+        <p>按谜题结构、叙事诡计与情绪浓度分类整理。你可以用标签筛选，也可以直接搜索片名或类型，快速找到今晚想看的烧脑电影。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="filmSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索神迷电影</label>
+        <input id="filmSearch" type="search" placeholder="搜索片名、类型或关键词，例如：时间循环、囚禁、记忆">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类型筛选神迷电影">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="loop">时间循环</button>
+        <button class="chip" data-filter="memory">记忆谜题</button>
+        <button class="chip" data-filter="trap">密闭空间</button>
+        <button class="chip" data-filter="detective">推理追踪</button>
+        <button class="chip" data-filter="scifi">科幻悬念</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前展示 6 部神迷电影推荐。</p>
+
+      <div class="grid" id="filmGrid">
+
+        <article class="card" data-cat="loop" data-keywords="时间循环 轮回 惊悚 烧脑电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="钟表与走廊灯光的悬疑风格画面，对应时间循环题材神迷电影" width="700" height="437" loading="lazy">
+            <span class="badge hot">本周热门</span>
+            <button class="heart" type="button" aria-pressed="false" data-count="1284" aria-label="收藏《零点重演》">♡ <span>1284</span></button>
+          </div>
+          <div class="card-body">
+            <h3>零点重演</h3>
+            <div class="meta"><span>2023</span><span>悬疑 / 惊悚</span><span>片长 112 分钟</span></div>
+            <p>同一场午夜列车事故被反复回放，主角必须在第七次循环前找出真正的变量。谜题线索埋在车厢编号与广播时差里。</p>
+            <div class="tags"><span class="tag">时间循环</span><span class="tag">多线叙事</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="memory" data-keywords="记忆 身份 反转 烧脑电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="胶片与暗色光束，象征记忆谜题类神迷电影的破碎感" width="700" height="437" loading="lazy">
+            <span class="badge">编辑力荐</span>
+            <button class="heart" type="button" aria-pressed="false" data-count="967" aria-label="收藏《第七段记忆》">♡ <span>967</span></button>
+          </div>
+          <div class="card-body">
+            <h3>第七段记忆</h3>
+            <div class="meta"><span>2022</span><span>悬疑 / 剧情</span><span>片长 126 分钟</span></div>
+            <p>一位记忆整理师发现客户的人生记录里少了一段，而那段恰好与自己有关。全片用色调区分真假记忆，二刷能看到大量伏笔。</p>
+            <div class="tags"><span class="tag">记忆谜题</span><span class="tag">身份反转</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trap" data-keywords="密闭空间 逃生 心理 烧脑电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="狭长通道与冷色灯光，对应密闭空间题材神迷电影" width="700" height="437" loading="lazy">
+            <span class="badge">高分佳作</span>
+            <button class="heart" type="button" aria-pressed="false" data-count="1510" aria-label="收藏《回声公寓》">♡ <span>1510</span></button>
+          </div>
+          <div class="card-body">
+            <h3>回声公寓</h3>
+            <div class="meta"><span>2024</span><span>悬疑 / 心理</span><span>片长 98 分钟</span></div>
+            <p>六名住户被困在同一栋楼里，每层住户听到的门外声音都不一样。声音是线索，也是误导，结局揭晓时观众往往要重看开场。</p>
+            <div class="tags"><span class="tag">密闭空间</span><span class="tag">声音设计</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="detective" data-keywords="推理 追踪 线索 烧脑电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="复古胶片摄影机与档案材料，对应推理追踪类神迷电影" width="700" height="437" loading="lazy">
+            <span class="badge">经典重看</span>
+            <button class="heart" type="button" aria-pressed="false" data-count="742" aria-label="收藏《雾港档案》">♡ <span>742</span></button>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <div class="meta"><span>2021</span><span>悬疑 / 犯罪</span><span>片长 134 分钟</span></div>
+            <p>一份被退回三次的旧档案，牵出港区十年的失踪案。影片用卷宗编号做时间线标记，适合喜欢慢节奏追踪的观众。</p>
+            <div class="tags"><span class="tag">推理追踪</span><span class="tag">案件复盘</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi" data-keywords="科幻 悬念 未来 烧脑电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="夜色中的城市光轨与远景，对应科幻悬念题材神迷电影" width="700" height="437" loading="lazy">
+            <span class="badge">新片速递</span>
+            <button class="heart" type="button" aria-pressed="false" data-count="1108" aria-label="收藏《静默轨道》">♡ <span>1108</span></button>
+          </div>
+          <div class="card-body">
+            <h3>静默轨道</h3>
+            <div class="meta"><span>2025</span><span>科幻 / 悬疑</span><span>片长 121 分钟</span></div>
+            <p>太空站接收到的求救信号来自尚未出发的货船。当时间顺序被打破，唯一可信的只剩每个人的证词偏差。</p>
+            <div class="tags"><span class="tag">科幻悬念</span><span class="tag">时间悖论</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="loop" data-keywords="时间循环 蝴蝶效应 烧脑电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70" alt="放映厅红色座椅与光束，代表反复重看的神迷电影体验" width="700" height="437" loading="lazy">
+            <span class="badge">观众口碑</span>
+            <button class="heart" type="button" aria-pressed="false" data-count="836" aria-label="收藏《回放者的房间》">♡ <span>836</span></button>
+          </div>
+          <div class="card-body">
+            <h3>回放者的房间</h3>
+            <div class="meta"><span>2024</span><span>悬疑 / 剧情</span><span>片长 105 分钟</span></div>
+            <p>一位剪辑师在旧录像里发现了自己从未拍过的镜头，而每修改一次录像，现实就少一名在场者。叙事结构干净利落。</p>
+            <div class="tags"><span class="tag">时间循环</span><span class="tag">媒介叙事</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="container">
+      <div class="route">
+        <div class="section-head">
+          <span class="section-kicker" style="color:#ffb86b;">观影路线</span>
+          <h2>从入门到硬核：四步看懂神迷电影</h2>
+          <p>新手常被“烧脑”两个字吓退，其实神迷电影有清晰的观看顺序。跟着下面的路线，既不会被剧透，也能逐步训练自己的推理习惯。</p>
+        </div>
+        <div class="route-grid">
+          <div class="step">
+            <span class="num">01</span>
+            <h3>先看结构简单的</h3>
+            <p>从线索外露、节奏线性的作品入手，重点是熟悉“埋线—回收”的观看方式，而不是一开始就挑战多重时间线。</p>
+          </div>
+          <div class="step">
+            <span class="num">02</span>
+            <h3>再练空间与声音</h3>
+            <p>密闭空间类神迷电影的关键往往藏在环境音和门锁顺序里。看片时留意谁先说话、谁沉默。</p>
+          </div>
+          <div class="step">
+            <span class="num">03</span>
+            <h3>接受不可靠叙述</h3>
+            <p>当主角的证词开始自相矛盾，不要急着判定他是骗子，先记录矛盾出现的时间点，这是神迷电影最常用的方法。</p>
+          </div>
+          <div class="step">
+            <span class="num">04</span>
+            <h3>二刷验证伏笔</h3>
+            <p>看完第一遍先写三行猜测，再回看开场五分钟。多数神迷电影的真实答案，就在第一场戏的某个道具里。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="影院放映机与观众剪影，呈现神迷电影的集体观影现场" width="900" height="720" loading="lazy">
+        <div class="about-text">
+          <span class="section-kicker">关于神迷</span>
+          <h2>我们把“烧脑”拆成了可学习的步骤</h2>
+          <p>神迷电影相信，好的悬疑不是让人看不懂，而是让人愿意再看一遍。我们的编辑团队由影评人、编剧与剪辑师组成，每部推荐片都经过至少三人独立验证，确保解析不剧透、逻辑能自洽。</p>
+          <p>不追热点榜单，也不做夸张标题。我们更愿意花时间整理片单的观看顺序、标注关键道具、记录观众最容易忽略的前后呼应。</p>
+          <ul class="checklist">
+            <li>所有解析均标注剧透等级，阅读前有明确提示。</li>
+            <li>片单按“入门 / 进阶 / 硬核”三级分类，随看随取。</li>
+            <li>每月更新神迷电影专题，跟踪新片与冷门佳作。</li>
+            <li>与影院联合举办线下重映场，观影后现场拆解谜题。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">影迷之声</span>
+        <h2>他们这样评价神迷电影的片单</h2>
+        <p>来自影迷社区的公开反馈，已做匿名处理。真实的观影感受，往往比评分更能说明一部神迷电影是否值得重看。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>“按路线顺序看完三部，第一次在看片时主动记下道具位置。到最后一部，我居然提前十分钟猜中了结局。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><span>林雾 · 影迷 · 观看 68 部</span></div>
+        </div>
+        <div class="quote">
+          <p>“零剧透解析这点很实在，读完只会更想看片，而不是觉得已经知道答案。评论区也在认真讨论时间线。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span>周叙 · 编剧 · 观看 41 部</span></div>
+        </div>
+        <div class="quote">
+          <p>“最爱密闭空间那一栏。看完《回声公寓》当晚我就把家里的门禁声音全部重新听了一遍，确实有味道。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">岑</span><span>岑野 · 声音设计师 · 观看 90 部</span></div>
+        </div>
+        <div class="quote">
+          <p>“片单更新稳定，每周都有新内容。标签筛选很省时间，我一般直接点科幻悬念，十分钟就能定下今晚看什么。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">许</span><span>许迟 · 影迷 · 观看 55 部</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">常见问答</span>
+        <h2>关于神迷电影，你可能想问</h2>
+        <p>点开问题查看答案。若还有其他疑问，可以通过页面底部的订阅入口留言，我们会在下一期片单中回应。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">神迷电影和普通悬疑片单有什么不同？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们更看重影片的谜题结构，而不只是气氛紧张。每部入选作品都会标注可推理性、反转合理度与重看价值，方便你判断它是否适合自己。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">解析会不会剧透？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>所有内容都标注剧透等级，默认版本只讲铺垫方式与观影提示，涉及结局的部分需要你主动点击展开。我们更鼓励先看片，再看解析。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规片单每周更新一次，专题片单每月一次。遇到重映或新片上线，会额外增加单篇推荐，更新信息都会在首页的迷影片单区体现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以推荐片单之外的作品吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>非常欢迎。通过订阅入口留下片名与推荐理由，编辑团队会在三周内审核，入选作品会进入下期神迷电影专题并注明推荐来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>每周一封神迷电影观影简报</h2>
+          <p>片单更新、重映提醒、零剧透解析抢先看。输入邮箱即可订阅，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>神迷电影</h3>
+        <p>专注悬疑烧脑影片推荐与解析的迷影观影指南。我们不追热度，只挑值得反复推敲的神迷电影。</p>
+        <p>内容更新至 2026 年 12 月，全部解析均标注剧透等级。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">本周迷影片单</a></li>
+          <li><a href="#route">四步观影路线</a></li>
+          <li><a href="#about">关于神迷电影</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#films">提交影片推荐</a></li>
+          <li><a href="#voices">查看影迷之声</a></li>
+          <li><a href="#faq">阅读常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神迷电影 · 迷影观影指南</span>
+      <span>关键词：神迷电影 · 悬疑烧脑片单 · 迷影观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#filmGrid .card');
+  var hint = document.getElementById('resultHint');
+  var searchInput = document.getElementById('filmSearch');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + card.dataset.keywords).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前展示 ' + visible + ' 部神迷电影推荐' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var kw = (searchInput.value || '').trim();
+    applyFilters();
+    showToast(kw ? '已按“' + kw + '”筛选神迷电影' : '已恢复全部神迷电影');
+  });
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      btn.setAttribute('aria-pressed', String(!pressed));
+      span.textContent = pressed ? base : base + 1;
+      btn.style.color = pressed ? '' : '#e0473c';
+      showToast(pressed ? '已取消收藏' : '已加入收藏，稍后可在片单中查看');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    showToast(ok ? '订阅成功，下一期神迷电影简报将发送到你的邮箱' : '请填写正确的邮箱地址');
+    if(ok){ subForm.reset(); }
+  });
+
+  /* 回到顶部 + 当前导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    toTop.classList.toggle('show', y > 420);
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 140 <= y) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + currentId || (currentId === '' && href === '#top'));
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
